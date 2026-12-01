@@ -22,7 +22,7 @@ export default {
                 },
                 "2026": {
                     "plan": 1.48,
-                    "actual": null
+                    "actual": 1.3
                 },
                 "2027": {
                     "plan": 1.61,
@@ -64,7 +64,7 @@ export default {
                 },
                 "2026": {
                     "plan": 0.68,
-                    "actual": null
+                    "actual": 0.5
                 },
                 "2027": {
                     "plan": 0.76,
@@ -106,7 +106,7 @@ export default {
                 },
                 "2026": {
                     "plan": 48,
-                    "actual": null
+                    "actual": 46.5
                 },
                 "2027": {
                     "plan": 46,
@@ -148,7 +148,7 @@ export default {
                 },
                 "2026": {
                     "plan": 18.77,
-                    "actual": null
+                    "actual": 13
                 },
                 "2027": {
                     "plan": 17.82,
@@ -190,7 +190,7 @@ export default {
                 },
                 "2026": {
                     "plan": 28.46,
-                    "actual": null
+                    "actual": 19.1
                 },
                 "2027": {
                     "plan": 26.34,
@@ -275,7 +275,7 @@ export default {
                 },
                 "2026": {
                     "plan": 42.77,
-                    "actual": null
+                    "actual": 55
                 },
                 "2027": {
                     "plan": 45.83,
@@ -317,7 +317,7 @@ export default {
                 },
                 "2026": {
                     "plan": 0.9,
-                    "actual": null
+                    "actual": 1.3
                 },
                 "2027": {
                     "plan": 0.98,
@@ -359,7 +359,7 @@ export default {
                 },
                 "2026": {
                     "plan": 18.09,
-                    "actual": null
+                    "actual": 16.7
                 },
                 "2027": {
                     "plan": 17.31,
@@ -389,7 +389,7 @@ export default {
             "data": {
                 "2023": {
                     "plan": 19.8,
-                    "actual": 19.8
+                    "actual": 16.4
                 },
                 "2024": {
                     "plan": 18.9,
@@ -397,11 +397,11 @@ export default {
                 },
                 "2025": {
                     "plan": 18,
-                    "actual": 15.4
+                    "actual": 15.5
                 },
                 "2026": {
                     "plan": 17.1,
-                    "actual": null
+                    "actual": 14.8
                 },
                 "2027": {
                     "plan": 16.2,
@@ -443,7 +443,7 @@ export default {
                 },
                 "2026": {
                     "plan": 21.71,
-                    "actual": null
+                    "actual": 32
                 },
                 "2027": {
                     "plan": 26.29,
@@ -481,11 +481,11 @@ export default {
                 },
                 "2025": {
                     "plan": 28.57,
-                    "actual": 21
+                    "actual": 22
                 },
                 "2026": {
                     "plan": 32.86,
-                    "actual": null
+                    "actual": 17
                 },
                 "2027": {
                     "plan": 37.14,
@@ -571,7 +571,7 @@ export default {
                 },
                 "2026": {
                     "plan": 325.17,
-                    "actual": null
+                    "actual": 310
                 },
                 "2027": {
                     "plan": 344.29,
@@ -613,7 +613,7 @@ export default {
                 },
                 "2026": {
                     "plan": 2.83,
-                    "actual": null
+                    "actual": 2.792
                 },
                 "2027": {
                     "plan": 2.78,
@@ -655,7 +655,7 @@ export default {
                 },
                 "2026": {
                     "plan": 1.43,
-                    "actual": null
+                    "actual": -1.7
                 },
                 "2027": {
                     "plan": 1.57,
@@ -697,7 +697,7 @@ export default {
                 },
                 "2026": {
                     "plan": 39.14,
-                    "actual": null
+                    "actual": 17
                 },
                 "2027": {
                     "plan": 41.86,
@@ -739,7 +739,7 @@ export default {
                 },
                 "2026": {
                     "plan": 65.43,
-                    "actual": null
+                    "actual": 72
                 },
                 "2027": {
                     "plan": 71.57,
@@ -781,7 +781,7 @@ export default {
                 },
                 "2026": {
                     "plan": 4.44,
-                    "actual": null
+                    "actual": 4.2
                 },
                 "2027": {
                     "plan": 4.46,
@@ -823,7 +823,7 @@ export default {
                 },
                 "2026": {
                     "plan": 57.14,
-                    "actual": null
+                    "actual": 64.6
                 },
                 "2027": {
                     "plan": 62.86,
@@ -865,7 +865,7 @@ export default {
                 },
                 "2026": {
                     "plan": 23.71,
-                    "actual": null
+                    "actual": 25.5
                 },
                 "2027": {
                     "plan": 30.29,
@@ -907,7 +907,7 @@ export default {
                 },
                 "2026": {
                     "plan": 12.91,
-                    "actual": null
+                    "actual": 2.25
                 },
                 "2027": {
                     "plan": 17.19,
@@ -951,7 +951,7 @@ export default {
                 },
                 "2026": {
                     "plan": 15.71,
-                    "actual": null
+                    "actual": 15.9
                 },
                 "2027": {
                     "plan": 16.76,
@@ -993,7 +993,7 @@ export default {
                 },
                 "2026": {
                     "plan": 31.29,
-                    "actual": null
+                    "actual": 22.3
                 },
                 "2027": {
                     "plan": 31.7,
@@ -1035,7 +1035,7 @@ export default {
                 },
                 "2026": {
                     "plan": 3.54,
-                    "actual": null
+                    "actual": 3.4
                 },
                 "2027": {
                     "plan": 3.67,
@@ -1077,7 +1077,7 @@ export default {
                 },
                 "2026": {
                     "plan": 35.71,
-                    "actual": null
+                    "actual": 38
                 },
                 "2027": {
                     "plan": 39.29,
@@ -1119,7 +1119,7 @@ export default {
                 },
                 "2026": {
                     "plan": 2.57,
-                    "actual": 0
+                    "actual": 3
                 },
                 "2027": {
                     "plan": 2.43,
@@ -1161,7 +1161,7 @@ export default {
                 },
                 "2026": {
                     "plan": 6.14,
-                    "actual": null
+                    "actual": 6
                 },
                 "2027": {
                     "plan": 4.86,
@@ -1203,7 +1203,7 @@ export default {
                 },
                 "2026": {
                     "plan": 8.57,
-                    "actual": null
+                    "actual": 8.48
                 },
                 "2027": {
                     "plan": 9.43,
@@ -1245,7 +1245,7 @@ export default {
                 },
                 "2026": {
                     "plan": 0.73,
-                    "actual": null
+                    "actual": 1.04
                 },
                 "2027": {
                     "plan": 0.87,
@@ -1331,7 +1331,7 @@ export default {
                 },
                 "2026": {
                     "plan": 262.86,
-                    "actual": null
+                    "actual": 235
                 },
                 "2027": {
                     "plan": 277.14,
@@ -1373,7 +1373,7 @@ export default {
                 },
                 "2026": {
                     "plan": 48.57,
-                    "actual": null
+                    "actual": 64.6
                 },
                 "2027": {
                     "plan": 56.43,
@@ -1415,7 +1415,7 @@ export default {
                 },
                 "2026": {
                     "plan": 4.5,
-                    "actual": null
+                    "actual": 4.27
                 },
                 "2027": {
                     "plan": 4.5,
@@ -1457,7 +1457,7 @@ export default {
                 },
                 "2026": {
                     "plan": 11.43,
-                    "actual": null
+                    "actual": 11
                 },
                 "2027": {
                     "plan": 13.57,
@@ -1499,7 +1499,7 @@ export default {
                 },
                 "2026": {
                     "plan": 24,
-                    "actual": null
+                    "actual": 30.8
                 },
                 "2027": {
                     "plan": 28,
@@ -1541,7 +1541,7 @@ export default {
                 },
                 "2026": {
                     "plan": 12.14,
-                    "actual": null
+                    "actual": 22.6
                 },
                 "2027": {
                     "plan": 15.36,
@@ -1583,7 +1583,7 @@ export default {
                 },
                 "2026": {
                     "plan": 14.51,
-                    "actual": null
+                    "actual": 11.9
                 },
                 "2027": {
                     "plan": 13.39,
@@ -2028,4 +2028,4 @@ export default {
     ]
 };
 
-// Last Updated: 2026-05-27T14:22:40.193Z
+// Last Updated: 2026-12-01T14:03:16.556Z
